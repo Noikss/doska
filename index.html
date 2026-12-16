@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Цветочная мастерская Флора — букеты и цветочные композиции на заказ.">
+  <title>Флора - цветочная мастерская</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="flower-svgrepo-com.svg">
+</head>
+
+<body>
+
+  <header class="header">
+    <a class="logo" href="#home">Флора<span>✿</span></a>
+    <nav>
+      <a href="#about">О нас</a>
+      <a href="bouquets.html">Букеты</a>
+      <a href="#services">Услуги</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <a class="phone">+7 (918) 888-90-88</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">ЦВЕТОЧНАЯ МАСТЕРСКАЯ</p>
+        <h1>Цветы, которые<br>говорят за вас</h1>
+        <p class="lead">Собираем букеты для важных моментов, тёплых встреч и просто хорошего настроения.</p>
+        <a class="btn" href="#contacts">Заказать букет</a>
+      </div>
+      <div class="hero-photo"><img src="images/catalogue_content_3.png"></div>
+    </section>
+
+    <section class="section about" id="about">
+
+      <div>
+        <p class="eyebrow">НЕБОЛЬШАЯ МАСТЕРСКАЯ</p>
+        <h2>О мастерской</h2>
+      </div>
+
+      <p>«Флора» - цветочная мастерская, где с вниманием относятся к каждой детали. Мы подбираем цветы, сочетания
+        оттенков и оформление, чтобы букет подходил именно вашему поводу. Расскажите, что вы хотите, а мы поможем
+        определиться.
+      </p>
+    </section>
+
+    <section class="section" id="bouquets">
+      <p class="eyebrow">НАШИ РАБОТЫ</p>
+      <h2>Букеты и композиции</h2>
+
+      <div class="cards">
+
+        <article class="card"><img src="images/flowers1.jpeg">
+          <h3>Нежность</h3>
+          <p>Лёгкие оттенки и воздушное оформление</p>
+        </article>
+
+        <article class="card"><img src="images/flowers2.jpg">
+          <h3>Классика</h3>
+          <p>Букет для особенного события</p>
+        </article>
+
+        <article class="card"><img src="images/flowers3.jpeg">
+          <h3>Полевое настроение</h3>
+          <p>Естественные формы и сезонные цветы</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <p class="eyebrow">ЧТО МЫ ДЕЛАЕМ</p>
+      <h2>Наши услуги</h2>
+      <div class="service-list">
+
+        <div>
+          <b>01</b><span><strong>Букеты на заказ</strong><small>Подберём цветы и оформление под ваш повод.</small></span>
+        </div>
+
+        <div>
+          <b>02</b><span><strong>Цветочные композиции</strong><small>Композиции в коробках, корзинах и вазах.</small></span>
+        </div>
+
+        <div>
+          <b>03</b><span><strong>Оформление мероприятий</strong><small>Цветочные детали для праздников и небольших событий.</small></span>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="order">
+      <div>
+        <p class="eyebrow">ВСЁ ПРОСТО</p>
+        <h2>Как сделать заказ?</h2>
+        <p>Оставьте заявку, и мы свяжемся с вами, чтобы обсудить пожелания, состав букета и стоимость.</p>
+      </div>
+      <a class="btn btn-light" href="#contacts">Оставить заявку</a>
+    </section>
+
+    <section class="section contact" id="contacts">
+      <div>
+        <p class="eyebrow">БУДЕМ НА СВЯЗИ</p>
+        <h2>Контакты</h2>
+        <p><strong>Телефон</strong><br><a href="tel:+79188889088">+7 (918) 888-90-88</a></p>
+        <p><strong>Адрес</strong><br>г. Краснодар, ул. Северная, д. 211</p>
+        <p><strong>Режим работы</strong><br>Ежедневно, с 10:00 до 18:00</p>
+      </div>
+
+      <form id="requestForm" method="post">
+        <h3>Оставить заявку</h3>
+        <label>Ваше имя<input name="name" required minlength="2" placeholder="Как к вам обращаться"></label>
+        <label>Номер телефона<input name="phone" required type="tel" placeholder="+7 (___) ___-__-__"></label>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <label>Комментарий<textarea name="comment" rows="3" placeholder="Какой букет вас интересует?"></textarea></label>
+        <label class="agree"><input type="checkbox" required> Я согласен(на) на обработку персональных данных</label>
+        <button class="btn" type="submit" disabled>Отправить заявку</button>
+        <p class="form-message" id="formMessage" role="status" aria-live="polite">Если форма не загрузилась, обновите страницу.</p>
+        <noscript>Для отправки заявки включите JavaScript.</noscript>
+      </form>
+    </section>
+
+  </main>
+
+  <footer><a class="logo" href="#home">Флора<span>✿</span></a>
+    <p> 2026 Цветочная мастерская «Флора»</p>
+  </footer>
+
+  <script src="./script.js?v=20261215-2"></script>
+</body>
+</html>
